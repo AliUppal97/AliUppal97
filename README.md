@@ -67,27 +67,9 @@ const ali = {
 
 <br/>
 
-## Featured Work
-
-<div align="center">
-
-<a href="https://github.com/AliUppal97/TaskFlow">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AliUppal97&repo=TaskFlow&theme=github_dark&hide_border=true&bg_color=0d1117" alt="TaskFlow" />
-</a>
-<a href="https://github.com/AliUppal97/ecommerce-revenue-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AliUppal97&repo=ecommerce-revenue-app&theme=github_dark&hide_border=true&bg_color=0d1117" alt="ecommerce-revenue-app" />
-</a>
-
-</div>
-
-<br/>
-
 ## GitHub Activity
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AliUppal97&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0d1117&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliUppal97&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=AliUppal97&theme=github-dark-blue&hide_border=true&background=0d1117" alt="Contribution streak" width="70%" />
 
