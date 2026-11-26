@@ -4,7 +4,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=160&section=header&text=Muhammad%20Ali&fontSize=52&fontColor=e6edf3&fontAlignY=45&desc=Senior%20Full-Stack%20Engineer%20%C2%B7%20SaaS%20%26%20AI&descSize=18&descAlignY=72&descColor=8b949e" width="100%" alt="Muhammad Ali — Senior Full-Stack Engineer" />
+<h1>Muhammad Ali</h1>
+
+<p><strong>Senior Full-Stack Engineer</strong> &nbsp;·&nbsp; SaaS &amp; AI &nbsp;·&nbsp; Lahore, Pakistan</p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+scalable+SaaS+platforms+end-to-end;NestJS+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+AWS;Shipping+AI-powered+products;Creator+of+Code+Sekho" alt="Typing intro" />
