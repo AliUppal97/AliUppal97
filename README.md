@@ -14,7 +14,7 @@
 
 <br/>
 
-<a href="https://innovexle.com"><img src="https://img.shields.io/badge/Website-innovexle.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Website" /></a>
+<!-- <a href="https://innovexle.com"><img src="https://img.shields.io/badge/Website-innovexle.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Website" /></a> -->
 <a href="mailto:aliuppal9797@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Open%20to-Senior%20%26%20AI%20Roles-0d1117?style=for-the-badge&logo=rocket&logoColor=3fb950" alt="Open to roles" />
 
