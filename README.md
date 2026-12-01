@@ -105,7 +105,7 @@ const ali = {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=AliUppal97&theme=github-dark-blue&hide_border=true&background=0d1117" alt="Contribution streak" width="70%" />
+<img src="https://streak-stats.demolab.com?user=AliUppal97&theme=github-dark-blue&hide_border=true&background=0d1117&timezone=Asia/Karachi" alt="Contribution streak" width="70%" />
 
 </div>
 
